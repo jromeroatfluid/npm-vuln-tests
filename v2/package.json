@@ -1,0 +1,13 @@
+{
+    "name": "test-vulnerabilities",
+    "version": "1.0.0",
+    "description": "Package for testing vulnerability scanner",
+    "main": "index.js",
+    "dependencies": {
+      "axios": "0.21.1",
+      "express": "4.16.0",
+      "lodash": "4.17.15",
+      "minimist": "1.2.5",
+      "moment": "2.29.1"
+    }
+  }
